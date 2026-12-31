@@ -1670,6 +1670,9 @@ h1, h2, h3, h4 {
     pointer-events: none;
     max-width: 90vw;
     width: 100%;
+    /* Límite visual: máximo 3 toasts visibles */
+    max-height: 200px;
+    overflow: hidden;
 }
 
 .toast {
@@ -1687,6 +1690,43 @@ h1, h2, h3, h4 {
     pointer-events: auto;
     position: relative;
     overflow: hidden;
+    cursor: pointer;
+    transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.toast:hover {
+    transform: translateX(-4px);
+}
+
+.toast-message {
+    flex: 1;
+    word-break: break-word;
+}
+
+.toast-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-radius: var(--radius-sm);
+    transition: all var(--transition-fast);
+    flex-shrink: 0;
+    margin-left: 8px;
+}
+
+.toast-close:hover {
+    background: rgba(255,255,255,0.1);
+    color: var(--text-primary);
+}
+
+.toast-close:focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
 }
 
 .toast::before {

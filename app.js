@@ -352,20 +352,61 @@ function getDailyBest(dailyKey) {
 // ========================================
 
 function showToast(message, type = 'info', duration = 3000) {
+    const container = DOM.toastContainer;
+    if (!container) return;
+
+    // Limitar toasts visibles (máximo 3)
+    const existingToasts = container.querySelectorAll('.toast');
+    if (existingToasts.length >= 3) {
+        existingToasts[0].classList.add('out');
+        existingToasts[0].addEventListener('transitionend', () => existingToasts[0].remove(), { once: true });
+    }
+
     const toast = document.createElement('div');
     toast.className = `toast ${type}`;
-    toast.textContent = message;
     toast.setAttribute('role', 'alert');
     toast.setAttribute('aria-live', 'polite');
+    toast.tabIndex = 0;
 
-    DOM.toastContainer.appendChild(toast);
+    toast.innerHTML = `
+        <span class="toast-message">${message}</span>
+        <button class="toast-close" aria-label="Cerrar" tabindex="-1">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+    `;
 
-    requestAnimationFrame(() => toast.style.opacity = '1');
+    container.appendChild(toast);
 
-    setTimeout(() => {
+    // Auto-dismiss
+    let dismissTimer = null;
+    const dismiss = () => {
+        clearTimeout(dismissTimer);
         toast.classList.add('out');
-        toast.addEventListener('transitionend', () => toast.remove());
-    }, duration);
+        toast.addEventListener('transitionend', () => toast.remove(), { once: true });
+    };
+
+    // Click en toast o botón cerrar = dismiss
+    toast.addEventListener('click', (e) => {
+        if (e.target.closest('.toast-close') || e.target === toast) {
+            dismiss();
+        }
+    });
+
+    // Tecla Escape o Enter en el botón
+    toast.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' || (e.key === 'Enter' && e.target.closest('.toast-close'))) {
+            dismiss();
+        }
+    });
+
+    dismissTimer = setTimeout(dismiss, duration);
+
+    // Pausar timer al hacer hover
+    toast.addEventListener('mouseenter', () => clearTimeout(dismissTimer));
+    toast.addEventListener('mouseleave', () => dismissTimer = setTimeout(dismiss, 2000));
 }
 
 // ========================================
