@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="50%" style="stop-color:#16213e"/>
+      <stop offset="100%" style="stop-color:#0f0f1f"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffcb05"/>
+      <stop offset="25%" style="stop-color:#ff6b35"/>
+      <stop offset="50%" style="stop-color:#3b82f6"/>
+      <stop offset="75%" style="stop-color:#22c55e"/>
+      <stop offset="100%" style="stop-color:#a855f7"/>
+    </linearGradient>
+    <linearGradient id="letterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffcb05"/>
+      <stop offset="100%" style="stop-color:#ff9f00"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="innerShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feOffset dx="0" dy="4"/>
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Fondo circular -->
+  <circle cx="256" cy="256" r="250" fill="url(#bgGrad)" stroke="url(#ringGrad)" stroke-width="8" filter="url(#glow)"/>
+
+  <!-- Anillo decorativo tipo Pokéball -->
+  <circle cx="256" cy="256" r="220" fill="none" stroke="url(#ringGrad)" stroke-width="4" opacity="0.3"/>
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#ffcb05" stroke-width="2" opacity="0.2"/>
+
+  <!-- Línea central estilo Pokéball -->
+  <line x1="60" y1="256" x2="452" y2="256" stroke="url(#ringGrad)" stroke-width="6" opacity="0.4"/>
+  <circle cx="256" cy="256" r="40" fill="url(#ringGrad)" opacity="0.3"/>
+
+  <!-- Letra R central (Rosco) -->
+  <text x="256" y="285"
+        font-family="'Press Start 2P', cursive"
+        font-size="140"
+        font-weight="400"
+        fill="url(#letterGrad)"
+        text-anchor="middle"
+        dominant-baseline="middle"
+        filter="url(#glow)">
+    R
+  </text>
+
+  <!-- Pequeño icono Pokéball arriba de la R -->
+  <g transform="translate(256, 120)">
+    <circle r="28" fill="#fff" stroke="#e0e0e0" stroke-width="3"/>
+    <path d="M-28 0 L28 0" stroke="#ffcb05" stroke-width="4"/>
+    <circle r="10" fill="#ffcb05"/>
+    <circle r="4" fill="#fff"/>
+  </g>
+
+  <!-- Detalles de letras alrededor (A, B, C, Ñ, Z) simulando el rosco -->
+  <g font-family="'Press Start 2P', cursive" font-size="24" fill="#ffcb05" opacity="0.4" text-anchor="middle">
+    <text x="100" y="120">A</text>
+    <text x="412" y="120">B</text>
+    <text x="412" y="392">C</text>
+    <text x="100" y="392">Z</text>
+    <text x="256" y="430">Ñ</text>
+  </g>
+
+  <!-- Brillo superior -->
+  <ellipse cx="256" cy="180" rx="120" ry="40" fill="url(#letterGrad)" opacity="0.1"/>
+</svg>

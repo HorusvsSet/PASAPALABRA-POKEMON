@@ -1,0 +1,989 @@
+{
+  "roscos": [
+    {
+      "id": "clasico",
+      "nombre": "Rosco Clásico",
+      "descripcion": "Pokémon, movimientos, objetos, habilidades y líderes de Kanto a Sinnoh",
+      "dificultad": "media",
+      "preguntas": [
+        {
+          "letter": "A",
+          "mode": "empieza",
+          "question": "Pokémon de tipo Roca/Volador que evoluciona de Omanyte y tiene forma de espiral fósil",
+          "answer": "Omastar",
+          "aliases": ["Omastar", "Omastar", "Omastar"]
+        },
+        {
+          "letter": "B",
+          "mode": "empieza",
+          "question": "Líder de Gimnasio de Ciudad Verde en Kanto, especialista en tipo Planta",
+          "answer": "Erika",
+          "aliases": ["Erika", "Erica"]
+        },
+        {
+          "letter": "C",
+          "mode": "empieza",
+          "question": "Movimiento de tipo Fuego de 110 de potencia que puede quemar y tiene 5 PP",
+          "answer": "Lanzallamas",
+          "aliases": ["Lanzallamas", "Lanza llamas", "Flamethrower"]
+        },
+        {
+          "letter": "D",
+          "mode": "empieza",
+          "question": "Pokémon starter de tipo Fuego en Kanto que evoluciona a Charmeleon",
+          "answer": "Charmander",
+          "aliases": ["Charmander", "Charmander", "Charmander"]
+        },
+        {
+          "letter": "E",
+          "mode": "empieza",
+          "question": "Objeto que cura 200 PS y se compra en el Centro Pokémon por 3000",
+          "answer": "Superpoción",
+          "aliases": ["Superpocion", "Super pocion", "Super Potion"]
+        },
+        {
+          "letter": "F",
+          "mode": "empieza",
+          "question": "Habilidad que impide al objetivo huir o cambiar (Trampa Arena, Sombra Fija)",
+          "answer": "Trampa Arena",
+          "aliases": ["Trampa Arena", "Arena Trampa", "Trap Arena", "Shadow Tag", "Sombra Fija"]
+        },
+        {
+          "letter": "G",
+          "mode": "empieza",
+          "question": "Pokémon de tipo Eléctrico que evoluciona con Piedra Trueno y es mascota de la franquicia",
+          "answer": "Pikachu",
+          "aliases": ["Pikachu", "Picachu", "Pikachú", "Pika chu"]
+        },
+        {
+          "letter": "H",
+          "mode": "empieza",
+          "question": "Movimiento de tipo Hielo de 110 potencia, 70% precisión, puede congelar",
+          "answer": "Ventisca",
+          "aliases": ["Ventisca", "Ventisca", "Blizzard"]
+        },
+        {
+          "letter": "I",
+          "mode": "empieza",
+          "question": "Objeto que permite a Eevee evolucionar a Glaceon en Sinnoh",
+          "answer": "Piedra Hielo",
+          "aliases": ["Piedra Hielo", "Piedra de Hielo", "Ice Stone", "Ice Rock"]
+        },
+        {
+          "letter": "J",
+          "mode": "empieza",
+          "question": "Líder de Gimnasio de Ciudad Malva en Kanto, especialista en tipo Veneno",
+          "answer": "Koga",
+          "aliases": ["Koga", "Coga"]
+        },
+        {
+          "letter": "K",
+          "mode": "empieza",
+          "question": "Pokémon legendario de tipo Psíquico, número 150 en la Pokédex original",
+          "answer": "Mewtwo",
+          "aliases": ["Mewtwo", "Mew two", "Mewtu", "Mewtu"]
+        },
+        {
+          "letter": "L",
+          "mode": "empieza",
+          "question": "Movimiento de tipo Normal que siempre deja al objetivo con 1 PS (no afecta a Fantasma)",
+          "answer": "Aguante",
+          "aliases": ["Aguante", "Endure", "Endeavor"]
+        },
+        {
+          "letter": "M",
+          "mode": "empieza",
+          "question": "Objeto que aumenta el Ataque un 50% pero bloquea el primer movimiento elegido",
+          "answer": "Banda Focus",
+          "aliases": ["Banda Focus", "Choice Band", "Banda Elección", "Focus Band"]
+        },
+        {
+          "letter": "N",
+          "mode": "empieza",
+          "question": "Habilidad que cura 1/16 de PS máximos cada turno (Lluvia, Curación)",
+          "answer": "Cura Natural",
+          "aliases": ["Cura Natural", "Natural Cure", "Curación Natural"]
+        },
+        {
+          "letter": "Ñ",
+          "mode": "contiene",
+          "question": "Pokémon de tipo Dragón/Volador pseudolegendario que evoluciona de Dragonair",
+          "answer": "Dragonite",
+          "aliases": ["Dragonite", "Dragonita", "Draco nite"]
+        },
+        {
+          "letter": "O",
+          "mode": "empieza",
+          "question": "Pokémon de tipo Agua/Psíquico que evoluciona de Slowpoke con Corona del Rey",
+          "answer": "Slowking",
+          "aliases": ["Slowking", "Slow king", "Rey Lento"]
+        },
+        {
+          "letter": "P",
+          "mode": "empieza",
+          "question": "Movimiento prioritario de tipo Normal que golpea primero (Mach Punch, Puño Vital)",
+          "answer": "Puño Vital",
+          "aliases": ["Puño Vital", "Mach Punch", "Puño Mach", "Vital Throw"]
+        },
+        {
+          "letter": "Q",
+          "mode": "contiene",
+          "question": "Objeto que evita que el portador sea dormido (Insomnio, Vitalidad)",
+          "answer": "Baya Zreza",
+          "aliases": ["Baya Zreza", "Baya Zreza", "Lum Berry", "Baya Lum", "Zreza"]
+        },
+        {
+          "letter": "R",
+          "mode": "empieza",
+          "question": "Líder de Gimnasio de Ciudad Azafrán en Kanto, especialista en tipo Psíquico",
+          "answer": "Sabrina",
+          "aliases": ["Sabrina", "Sabriña"]
+        },
+        {
+          "letter": "S",
+          "mode": "empieza",
+          "question": "Movimiento de tipo Planta de 120 potencia que recarga el turno siguiente",
+          "answer": "Planta Feroz",
+          "aliases": ["Planta Feroz", "Frenzy Plant", "Planta Feroz"]
+        },
+        {
+          "letter": "T",
+          "mode": "empieza",
+          "question": "Objeto que permite a Scyther evolucionar a Scizor al intercambiarlo",
+          "answer": "Recubrimiento Metálico",
+          "aliases": ["Recubrimiento Metálico", "Metal Coat", "Revestimiento Metalico"]
+        },
+        {
+          "letter": "U",
+          "mode": "contiene",
+          "question": "Pokémon de tipo Agua/Tierra que evoluciona de Marshtomp y es starter de Hoenn",
+          "answer": "Swampert",
+          "aliases": ["Swampert", "Suampert", "Swampert"]
+        },
+        {
+          "letter": "V",
+          "mode": "empieza",
+          "question": "Habilidad que duplica la Velocidad bajo lluvia (Nado Rápido)",
+          "answer": "Nado Rápido",
+          "aliases": ["Nado Rápido", "Nado Rapido", "Swift Swim", "Swift Swim"]
+        },
+        {
+          "letter": "W",
+          "mode": "contiene",
+          "question": "Movimiento de tipo Volador de 140 potencia que requiere recarga (Giga Impacto aéreo)",
+          "answer": "Golpe Aéreo",
+          "aliases": ["Golpe Aéreo", "Sky Attack", "Golpe Aereo", "Ataque Cielo"]
+        },
+        {
+          "letter": "X",
+          "mode": "contiene",
+          "question": "Pokémon legendario de tipo Psíquico que cambia forma con Meteorito (Deoxys)",
+          "answer": "Deoxys",
+          "aliases": ["Deoxys", "Deoxis", "Deoxis"]
+        },
+        {
+          "letter": "Y",
+          "mode": "contiene",
+          "question": "Objeto que cura quemadura, parálisis, veneno, congelación y sueño",
+          "answer": "Baya Zreza",
+          "aliases": ["Baya Zreza", "Baya Zreza", "Lum Berry", "Baya Lum"]
+        },
+        {
+          "letter": "Z",
+          "mode": "empieza",
+          "question": "Movimiento de tipo Eléctrico de 120 potencia que puede paralizar (Rayo, Thunderbolt)",
+          "answer": "Rayo",
+          "aliases": ["Rayo", "Thunderbolt", "Thunder Bolt"]
+        }
+      ]
+    },
+    {
+      "id": "experto",
+      "nombre": "Rosco Experto",
+      "descripcion": "Regiones, tipos, curiosidades, competitivo y lore profundo (Teselia a Paldea)",
+      "dificultad": "alta",
+      "preguntas": [
+        {
+          "letter": "A",
+          "mode": "empieza",
+          "question": "Región introducida en Pokémon Negro y Blanco, basada en Nueva York",
+          "answer": "Teselia",
+          "aliases": ["Teselia", "Unova", "Teselia"]
+        },
+        {
+          "letter": "B",
+          "mode": "empieza",
+          "question": "Pokémon mítico de tipo Acero/Psíquico que puede cambiar de forma (Genesect)",
+          "answer": "Genesect",
+          "aliases": ["Genesect", "Genesect", "Genesec"]
+        },
+        {
+          "letter": "C",
+          "mode": "empieza",
+          "question": "Habilidad que anula los efectos de las habilidades del rival (Mohicano, Mold Breaker)",
+          "answer": "Rompe Moldes",
+          "aliases": ["Rompe Moldes", "Mold Breaker", "Rompe Moldes", "Teravolt", "Turbofuego"]
+        },
+        {
+          "letter": "D",
+          "mode": "empieza",
+          "question": "Movimiento de tipo Dragón de 85 potencia que baja Atq. Esp. 2 niveles al usuario",
+          "answer": "Draco Meteoro",
+          "aliases": ["Draco Meteoro", "Draco Meteor", "Meteoro Draco"]
+        },
+        {
+          "letter": "E",
+          "mode": "empieza",
+          "question": "Forma regional de Meowth de tipo Siniestro introducida en Alola",
+          "answer": "Meowth de Alola",
+          "aliases": ["Meowth de Alola", "Alola Meowth", "Meowth Alola", "Meowth Alolano"]
+        },
+        {
+          "letter": "F",
+          "mode": "empieza",
+          "question": "Entrenador campeón de la Liga de Kalos que usa a Gardevoir como ace",
+          "answer": "Diantha",
+          "aliases": ["Diantha", "Diantha", "Diantea"]
+        },
+        {
+          "letter": "G",
+          "mode": "empieza",
+          "question": "Mecánica introducida en Galar que gigantifica Pokémon (Gigamax, Dynamax)",
+          "answer": "Dinamax",
+          "aliases": ["Dinamax", "Dynamax", "Gigamax", "Gmax"]
+        },
+        {
+          "letter": "H",
+          "mode": "empieza",
+          "question": "Pokémon legendario de tipo Hielo/Tierra que forma trío con Reshiram y Zekrom",
+          "answer": "Kyurem",
+          "aliases": ["Kyurem", "Kyurem", "Kyurem"]
+        },
+        {
+          "letter": "I",
+          "mode": "empieza",
+          "question": "Objeto que permite a Charizard megaevolucionar en Charizard Y",
+          "answer": "Charizardita Y",
+          "aliases": ["Charizardita Y", "Charizardite Y", "Charizardita Y", "Mega Stone Y"]
+        },
+        {
+          "letter": "J",
+          "mode": "contiene",
+          "question": "Pokémon paradoja de tipo Dragón/Lucha basado en Salamence (Ferroespinas)",
+          "answer": "Ferroespinas",
+          "aliases": ["Ferroespinas", "Iron Thorns", "Ferro Espinas", "Roaring Moon"]
+        },
+        {
+          "letter": "K",
+          "mode": "empieza",
+          "question": "Líder de Gimnasio de Pueblo Ladera en Paldea, especialista en tipo Bicho",
+          "answer": "Katia",
+          "aliases": ["Katia", "Katy", "Catia"]
+        },
+        {
+          "letter": "L",
+          "mode": "empieza",
+          "question": "Teratipo que cambia el tipo defensivo del Pokémon (mecánica de Paldea)",
+          "answer": "Teratipo",
+          "aliases": ["Teratipo", "Tera Type", "Teracristalizacion", "Terastal"]
+        },
+        {
+          "letter": "M",
+          "mode": "empieza",
+          "question": "Pokémon mítico de tipo Acero/Fantasma que tiene forma Resolución (Magearna)",
+          "answer": "Magearna",
+          "aliases": ["Magearna", "Magearna", "Magearna"]
+        },
+        {
+          "letter": "N",
+          "mode": "empieza",
+          "question": "Movimiento de tipo Hada de 90 potencia que sube Atq. Esp. si debilita (Moonblast)",
+          "answer": "Fuerza Lunar",
+          "aliases": ["Fuerza Lunar", "Moonblast", "Fuerza Luna", "Lunar Force"]
+        },
+        {
+          "letter": "Ñ",
+          "mode": "contiene",
+          "question": "Pokémon legendario de tipo Dragón/Fantasma fusión de Kyurem y Reshiram",
+          "answer": "Kyurem Blanco",
+          "aliases": ["Kyurem Blanco", "White Kyurem", "Kyurem Reshiram", "Kyurem Fusion"]
+        },
+        {
+          "letter": "O",
+          "mode": "empieza",
+          "question": "Objeto que protege de un golpe crítico (Caparazón, Caparazón Resistente)",
+          "answer": "Caparazón",
+          "aliases": ["Caparazón", "Shell Bell", "Caparazon", "Caparazón Resistente"]
+        },
+        {
+          "letter": "P",
+          "mode": "empieza",
+          "question": "Habilidad que cambia el tipo del usuario al tipo del movimiento recibido (Protean, Libero)",
+          "answer": "Proteico",
+          "aliases": ["Proteico", "Protean", "Libero", "Libre"]
+        },
+        {
+          "letter": "Q",
+          "mode": "contiene",
+          "question": "Pokémon de tipo Agua/Veneno que evoluciona de Mareanie y tiene corona de espinas",
+          "answer": "Toxapex",
+          "aliases": ["Toxapex", "Toxapex", "Toxa pex"]
+        },
+        {
+          "letter": "R",
+          "mode": "empieza",
+          "question": "Región de Pokémon Escarlata y Púrpura, basada en la Península Ibérica",
+          "answer": "Paldea",
+          "aliases": ["Paldea", "Paldea", "Paldea"]
+        },
+        {
+          "letter": "S",
+          "mode": "empieza",
+          "question": "Movimiento de tipo Acero de 130 potencia que baja Defensa y Def. Esp. (Flash Cannon)",
+          "answer": "Cañón Flash",
+          "aliases": ["Cañón Flash", "Flash Cannon", "Canon Flash", "Cañon Flash"]
+        },
+        {
+          "letter": "T",
+          "mode": "empieza",
+          "question": "Pokémon paradoja de tipo Tierra/Psíquico basado en Donphan (Colmillargo)",
+          "answer": "Colmillargo",
+          "aliases": ["Colmillargo", "Great Tusk", "Colmillo Largo", "Iron Treads"]
+        },
+        {
+          "letter": "U",
+          "mode": "contiene",
+          "question": "Habilidad que anula movimientos de prioridad (Armadura Reina, Dazzling)",
+          "answer": "Armadura Reina",
+          "aliases": ["Armadura Reina", "Queenly Majesty", "Dazzling", "Deslumbrar"]
+        },
+        {
+          "letter": "V",
+          "mode": "empieza",
+          "question": "Objeto que sube Atq. y Atq. Esp. 1 nivel pero confunde si HP < 50% (Baya Aguacate)",
+          "answer": "Baya Aguacate",
+          "aliases": ["Baya Aguacate", "Aguacate", "Avocado", "Baya Aguacate"]
+        },
+        {
+          "letter": "W",
+          "mode": "contiene",
+          "question": "Pokémon legendario de tipo Hada/Acero que controla el tiempo (Dialga)",
+          "answer": "Dialga",
+          "aliases": ["Dialga", "Dialga", "Dialga"]
+        },
+        {
+          "letter": "X",
+          "mode": "contiene",
+          "question": "Mecánica de Galar que permite movimientos Z exclusivos (Movimientos Max, G-Max)",
+          "answer": "Movimiento G-Max",
+          "aliases": ["G-Max", "Gmax", "Gigamax Move", "Movimiento GMax", "G Max Move"]
+        },
+        {
+          "letter": "Y",
+          "mode": "contiene",
+          "question": "Pokémon mítico de tipo Psíquico/Planta que puede aprender todos los movimientos (Mew)",
+          "answer": "Mew",
+          "aliases": ["Mew", "Mew", "Mew"]
+        },
+        {
+          "letter": "Z",
+          "mode": "empieza",
+          "question": "Cristal Z que potencia movimientos de tipo Dragón a 180 (Dragonium Z)",
+          "answer": "Dragonio Z",
+          "aliases": ["Dragonio Z", "Dragonium Z", "Dragon Z", "Cristal Z Dragon"]
+        }
+      ]
+    },
+    {
+      "id": "competitivo",
+      "nombre": "Rosco Competitivo",
+      "descripcion": "Estrategias VGC, capas de entrada, climate, tier list y mecánicas avanzadas",
+      "dificultad": "muy alta",
+      "preguntas": [
+        {
+          "letter": "A",
+          "mode": "empieza",
+          "question": "Habilidad que invierte los cambios de estadísticas del rival (Intimidar inverso)",
+          "answer": "Antagonismo",
+          "aliases": ["Antagonismo", "Contrary", "Antagonismo"]
+        },
+        {
+          "letter": "B",
+          "mode": "empieza",
+          "question": "Objeto que permite usar un movimiento Z una vez por batalla (Cristal Z)",
+          "answer": "Cristal Z",
+          "aliases": ["Cristal Z", "Z-Crystal", "Z Crystal", "Cristal Z"]
+        },
+        {
+          "letter": "C",
+          "mode": "empieza",
+          "question": "Capa de entrada que daña 1/8 HP máximos al cambiar (Púas, Stealth Rock)",
+          "answer": "Púas",
+          "aliases": ["Púas", "Stealth Rock", "Puas", "Rocas Ocultas"]
+        },
+        {
+          "letter": "D",
+          "mode": "empieza",
+          "question": "Clima que activa Hiedra Venenosa y reduce daño de Fuego (Lluvia, Rain)",
+          "answer": "Lluvia",
+          "aliases": ["Lluvia", "Rain", "Drizzle", "Chubasco"]
+        },
+        {
+          "letter": "E",
+          "mode": "empieza",
+          "question": "Pokémon con habilidad Travesura que roba objeto al hacer contacto",
+          "answer": "Sableye",
+          "aliases": ["Sableye", "Sableye", "Sableye"]
+        },
+        {
+          "letter": "F",
+          "mode": "empieza",
+          "question": "Formato oficial de dobles 6v6 con 4 Pokémon por lado (VGC, Video Game Championships)",
+          "answer": "VGC",
+          "aliases": ["VGC", "Video Game Championships", "VGC"]
+        },
+        {
+          "letter": "G",
+          "mode": "empieza",
+          "question": "Habilidad que copia la habilidad del rival al entrar (Rastreador, Trace)",
+          "answer": "Rastreador",
+          "aliases": ["Rastreador", "Trace", "Rastreador"]
+        },
+        {
+          "letter": "H",
+          "mode": "empieza",
+          "question": "Objeto que cura 1/16 PS máximos cada turno (Restos, Leftovers)",
+          "answer": "Restos",
+          "aliases": ["Restos", "Leftovers", "Restos"]
+        },
+        {
+          "letter": "I",
+          "mode": "empieza",
+          "question": "Estrategia de llevar 2 Pokémon con misma debilidad para atraer golpes (Double Target)",
+          "answer": "Doble Objetivo",
+          "aliases": ["Doble Objetivo", "Double Target", "Doble Blanco"]
+        },
+        {
+          "letter": "J",
+          "mode": "contiene",
+          "question": "Movimiento prioritario de tipo Hada que frena a Dragones (Juguete, Play Rough)",
+          "answer": "Juguete",
+          "aliases": ["Juguete", "Play Rough", "Juego Brutal"]
+        },
+        {
+          "letter": "K",
+          "mode": "empieza",
+          "question": "Capa de entrada que envenena a tipos no Acero/Veneno (Púas Tóxicas, Toxic Spikes)",
+          "answer": "Púas Tóxicas",
+          "aliases": ["Púas Tóxicas", "Toxic Spikes", "Puas Toxicas"]
+        },
+        {
+          "letter": "L",
+          "mode": "empieza",
+          "question": "Movimiento que impide el uso de objetos al rival (Embargo, Embargo)",
+          "answer": "Embargo",
+          "aliases": ["Embargo", "Embargo"]
+        },
+        {
+          "letter": "M",
+          "mode": "empieza",
+          "question": "Mecánica que permite a un Pokémon teracristalizar y cambiar su tipo (Teracristalización)",
+          "answer": "Teracristalización",
+          "aliases": ["Teracristalización", "Terastal", "Tera", "Teracristalizacion"]
+        },
+        {
+          "letter": "N",
+          "mode": "empieza",
+          "question": "Habilidad que anula efectos de terreno (Psíquico, Hadron, etc.)",
+          "answer": "Pantalla Mágica",
+          "aliases": ["Pantalla Mágica", "Magic Guard", "Pantalla Magica"]
+        },
+        {
+          "letter": "Ñ",
+          "mode": "contiene",
+          "question": "Pokémon con habilidad Guardia Mística que solo recibe daño de supereficaces",
+          "answer": "Shedinja",
+          "aliases": ["Shedinja", "Ninjask", "Shedinja"]
+        },
+        {
+          "letter": "O",
+          "mode": "empieza",
+          "question": "Objeto que sube Atq. Esp. 50% pero bloquea primer movimiento (Gafas Elección, Choice Specs)",
+          "answer": "Gafas Elección",
+          "aliases": ["Gafas Elección", "Choice Specs", "Gafas de Eleccion", "Specs"]
+        },
+        {
+          "letter": "P",
+          "mode": "empieza",
+          "question": "Estrategia de cambiar constantemente para desgastar con capas de entrada (Stall, Pivoting)",
+          "answer": "Pivoting",
+          "aliases": ["Pivoting", "Pivoteo", "Stall", "Cambio Constante"]
+        },
+        {
+          "letter": "Q",
+          "mode": "contiene",
+          "question": "Habilidad que duplica Velocidad en clima Arena (Impulsor Arena, Sand Rush)",
+          "answer": "Impulsor Arena",
+          "aliases": ["Impulsor Arena", "Sand Rush", "Impulsor de Arena"]
+        },
+        {
+          "letter": "R",
+          "mode": "empieza",
+          "question": "Movimiento que elimina capas de entrada del campo rival (Rapid Spin, Giro Rápido)",
+          "answer": "Giro Rápido",
+          "aliases": ["Giro Rápido", "Rapid Spin", "Giro Rapido", "Tornado"]
+        },
+        {
+          "letter": "S",
+          "mode": "empieza",
+          "question": "Habilidad que protege de golpes críticos (Caparazón, Shell Armor)",
+          "answer": "Caparazón",
+          "aliases": ["Caparazón", "Shell Armor", "Caparazon", "Battle Armor"]
+        },
+        {
+          "letter": "T",
+          "mode": "empieza",
+          "question": "Objeto que permite a un Pokémon megaevolucionar (Megapiedra, Mega Stone)",
+          "answer": "Megapiedra",
+          "aliases": ["Megapiedra", "Mega Stone", "Megapiedra", "Piedra Mega"]
+        },
+        {
+          "letter": "U",
+          "mode": "contiene",
+          "question": "Clima que activa Clorofila y reduce daño de Agua (Sol, Sunny Day, Drought)",
+          "answer": "Sol Intenso",
+          "aliases": ["Sol Intenso", "Sun", "Drought", "Sequia", "Sol"]
+        },
+        {
+          "letter": "V",
+          "mode": "empieza",
+          "question": "Movimiento de tipo Lucha que ignora cambios de estadísticas (Puño Certero, Aura Sphere)",
+          "answer": "Puño Certero",
+          "aliases": ["Puño Certero", "Aura Sphere", "Puño Aura", "Aura Esfera"]
+        },
+        {
+          "letter": "W",
+          "mode": "contiene",
+          "question": "Pokémon con habilidad Bromista que da prioridad a movimientos de estado",
+          "answer": "Sableye",
+          "aliases": ["Sableye", "Sableye", "Sableye", "Whimsicott", "Whimsicott"]
+        },
+        {
+          "letter": "X",
+          "mode": "contiene",
+          "question": "Estrategia de usar Protección para predecir y desgastar PP (Stall, PP Stall)",
+          "answer": "PP Stall",
+          "aliases": ["PP Stall", "Stall PP", "Desgaste PP"]
+        },
+        {
+          "letter": "Y",
+          "mode": "contiene",
+          "question": "Habilidad que cambia tipo Normal a Hielo y sube potencia (Piel Helada, Refrigerate)",
+          "answer": "Piel Helada",
+          "aliases": ["Piel Helada", "Refrigerate", "Piel de Hielo"]
+        },
+        {
+          "letter": "Z",
+          "mode": "empieza",
+          "question": "Zona en VGC donde solo 2 Pokémon pueden estar en campo al mismo tiempo (Formato Dobles)",
+          "answer": "Dobles",
+          "aliases": ["Dobles", "Doubles", "Doble", "Double Battle"]
+        }
+      ]
+    },
+    {
+      "id": "lore",
+      "nombre": "Rosco Lore y Curiosidades",
+      "descripcion": "Historia, mitología, Pokédex, anime, manga y datos ocultos de la franquicia",
+      "dificultad": "alta",
+      "preguntas": [
+        {
+          "letter": "A",
+          "mode": "empieza",
+          "question": "Pokémon que según la Pokédex nació de la nada en un vacío (Arceus)",
+          "answer": "Arceus",
+          "aliases": ["Arceus", "Arceus", "Arceus"]
+        },
+        {
+          "letter": "B",
+          "mode": "empieza",
+          "question": "Organización villana de Teselia que busca liberación total de Pokémon (Team Plasma)",
+          "answer": "Equipo Plasma",
+          "aliases": ["Equipo Plasma", "Team Plasma", "Plasma"]
+        },
+        {
+          "letter": "C",
+          "mode": "empieza",
+          "question": "Región inspirada en Francia, debut en X e Y (Kalos)",
+          "answer": "Kalos",
+          "aliases": ["Kalos", "Kalos"]
+        },
+        {
+          "letter": "D",
+          "mode": "empieza",
+          "question": "Pokémon que duerme 1000 años y despierta por canto de flauta (Jirachi)",
+          "answer": "Jirachi",
+          "aliases": ["Jirachi", "Jirachi", "Jirachi"]
+        },
+        {
+          "letter": "E",
+          "mode": "empieza",
+          "question": "Primera película de Pokémon: Mewtwo contraataca (1998)",
+          "answer": "Mewtwo Contraataca",
+          "aliases": ["Mewtwo Contraataca", "Mewtwo Strikes Back", "Película 1"]
+        },
+        {
+          "letter": "F",
+          "mode": "empieza",
+          "question": "Profesor que estudia evolución y formas regionales en Alola (Kukui)",
+          "answer": "Kukui",
+          "aliases": ["Kukui", "Profesor Kukui", "Kukui"]
+        },
+        {
+          "letter": "G",
+          "mode": "empieza",
+          "question": "Trío legendario de Kanto: Articuno, Zapdos y...",
+          "answer": "Moltres",
+          "aliases": ["Moltres", "Moltres"]
+        },
+        {
+          "letter": "H",
+          "mode": "empieza",
+          "question": "Pokémon que según la Pokédex puede conceder cualquier deseo (Jirachi)",
+          "answer": "Jirachi",
+          "aliases": ["Jirachi", "Jirachi"]
+        },
+        {
+          "letter": "I",
+          "mode": "empieza",
+          "question": "Juego donde aparece por primera vez la megaevolución (X e Y)",
+          "answer": "Pokémon X e Y",
+          "aliases": ["Pokemon X e Y", "X e Y", "XY", "Pokemon XY"]
+        },
+        {
+          "letter": "J",
+          "mode": "contiene",
+          "question": "Pokémon mítico que solo aparece en eventos y tiene forma Cielo (Shaymin)",
+          "answer": "Shaymin",
+          "aliases": ["Shaymin", "Shaymin", "Shaymin Cielo"]
+        },
+        {
+          "letter": "K",
+          "mode": "empieza",
+          "question": "Villano de Johto que usa a Lugia y Ho-Oh (Arquero, Archer)",
+          "answer": "Arquero",
+          "aliases": ["Arquero", "Archer", "Executive Archer"]
+        },
+        {
+          "letter": "L",
+          "mode": "empieza",
+          "question": "Libro que cuenta el origen del universo Pokémon (Placas de Arceus, Mythos)",
+          "answer": "Mito de Arceus",
+          "aliases": ["Mito de Arceus", "Arceus Myth", "Leyenda Arceus", "Placas"]
+        },
+        {
+          "letter": "M",
+          "mode": "empieza",
+          "question": "Pokémon que según la Pokédex creó el continuum espacio-tiempo (Dialga, Palkia, Giratina)",
+          "answer": "Trío Creación",
+          "aliases": ["Trío Creación", "Creation Trio", "Dialga Palkia Giratina", "Trío Dragón"]
+        },
+        {
+          "letter": "N",
+          "mode": "empieza",
+          "question": "Número de Pokédex de Bulbasaur en la Pokédex Nacional",
+          "answer": "001",
+          "aliases": ["001", "1", "Uno", "001"]
+        },
+        {
+          "letter": "Ñ",
+          "mode": "contiene",
+          "question": "Año de lanzamiento de Pokémon Rojo y Verde en Japón",
+          "answer": "1996",
+          "aliases": ["1996", "Noventa y seis", "96"]
+        },
+        {
+          "letter": "O",
+          "mode": "empieza",
+          "question": "Objeto que usa el jugador para capturar Pokémon (Poké Ball, Pokébola)",
+          "answer": "Poké Ball",
+          "aliases": ["Poké Ball", "Pokeball", "Pokébola", "Pokebola", "Super Ball"]
+        },
+        {
+          "letter": "P",
+          "mode": "empieza",
+          "question": "Protagonista del anime que quiere ser Maestro Pokémon (Ash Ketchum)",
+          "answer": "Ash Ketchum",
+          "aliases": ["Ash Ketchum", "Ash", "Satoshi", "Ash Ketchum"]
+        },
+        {
+          "letter": "Q",
+          "mode": "contiene",
+          "question": "Pokémon que evoluciona al subir de nivel con alta amistad (Eevee, Pichu, Riolu)",
+          "answer": "Amistad",
+          "aliases": ["Amistad", "Friendship", "Felicidad", "Happiness"]
+        },
+        {
+          "letter": "R",
+          "mode": "empieza",
+          "question": "Región basada en Hawái, debut en Sol y Luna (Alola)",
+          "answer": "Alola",
+          "aliases": ["Alola", "Alola"]
+        },
+        {
+          "letter": "S",
+          "mode": "empieza",
+          "question": "Pokémon legendario que duerme en el fondo del mar (Kyogre)",
+          "answer": "Kyogre",
+          "aliases": ["Kyogre", "Kyogre"]
+        },
+        {
+          "letter": "T",
+          "mode": "empieza",
+          "question": "Tipo que fue añadido en Gen 2 para equilibrar Psíquico (Siniestro, Dark)",
+          "answer": "Siniestro",
+          "aliases": ["Siniestro", "Dark", "Tipo Siniestro", "Tipo Oscuridad"]
+        },
+        {
+          "letter": "U",
+          "mode": "contiene",
+          "question": "Pokémon que aparece en la portada de Pokémon Azul (Articuno)",
+          "answer": "Articuno",
+          "aliases": ["Articuno", "Articuno"]
+        },
+        {
+          "letter": "V",
+          "mode": "empieza",
+          "question": "Villano de Kalos que busca belleza eterna (Lysandre)",
+          "answer": "Lysandre",
+          "aliases": ["Lysandre", "Flare", "Lysandro"]
+        },
+        {
+          "letter": "W",
+          "mode": "contiene",
+          "question": "Pokémon que según la Pokédex tiene un IQ de 5000 (Alakazam)",
+          "answer": "Alakazam",
+          "aliases": ["Alakazam", "Alakazam", "Alakazam"]
+        },
+        {
+          "letter": "X",
+          "mode": "contiene",
+          "question": "Juego spin-off de fotografía en Nintendo 64 (Pokémon Snap)",
+          "answer": "Pokémon Snap",
+          "aliases": ["Pokemon Snap", "Snap", "Pokemon Snap 64"]
+        },
+        {
+          "letter": "Y",
+          "mode": "contiene",
+          "question": "Pokémon mítico que se obtiene en evento de 20 aniversario (Mew)",
+          "answer": "Mew",
+          "aliases": ["Mew", "Mew", "Mew"]
+        },
+        {
+          "letter": "Z",
+          "mode": "empieza",
+          "question": "Zona final de Pokémon Rojo/Azul donde está Mewtwo (Cueva Celeste)",
+          "answer": "Cueva Celeste",
+          "aliases": ["Cueva Celeste", "Cerulean Cave", "Cueva Azul", "Cerulean"]
+        }
+      ]
+    },
+    {
+      "id": "maestro",
+      "nombre": "Rosco Maestro",
+      "descripcion": "Mezcla experta: competitivo, lore, mecánicas ocultas, trivia extrema (solo para cracks)",
+      "dificultad": "extrema",
+      "preguntas": [
+        {
+          "letter": "A",
+          "mode": "empieza",
+          "question": "Habilidad oculta de Garchomp que cura 1/16 HP al cambiar (Rough Skin -> Sand Force)",
+          "answer": "Fuerza Arena",
+          "aliases": ["Fuerza Arena", "Sand Force", "Fuerza de Arena"]
+        },
+        {
+          "letter": "B",
+          "mode": "empieza",
+          "question": "Base stat total de Arceus (el más alto de Pokémon no mega/ultra/primordial)",
+          "answer": "720",
+          "aliases": ["720", "Setecientos veinte"]
+        },
+        {
+          "letter": "C",
+          "mode": "empieza",
+          "question": "Categoría de tier Smogon por encima de OU (Ubers, Anything Goes)",
+          "answer": "Ubers",
+          "aliases": ["Ubers", "Uber", "Tier Ubers"]
+        },
+        {
+          "letter": "D",
+          "mode": "empieza",
+          "question": "Movimiento que tiene 100% precisión bajo Lluvia (Trueno, Hurricane, Thunder)",
+          "answer": "Trueno",
+          "aliases": ["Trueno", "Thunder", "Rayos"]
+        },
+        {
+          "letter": "E",
+          "mode": "empieza",
+          "question": "Efecto de la baya Zreza (cura estado) y su versión de baya única (Lum Berry)",
+          "answer": "Baya Zreza",
+          "aliases": ["Baya Zreza", "Lum Berry", "Baya Lum"]
+        },
+        {
+          "letter": "F",
+          "mode": "empieza",
+          "question": "Frame data: frames de startup del movimiento Proteger en VGC (2 frames)",
+          "answer": "2 frames",
+          "aliases": ["2 frames", "2", "Dos frames", "Instantáneo"]
+        },
+        {
+          "letter": "G",
+          "mode": "empieza",
+          "question": "Pokémon con mayor velocidad base no legendario (Ninjask 160, Deoxys-S 180)",
+          "answer": "Ninjask",
+          "aliases": ["Ninjask", "Ninjask"]
+        },
+        {
+          "letter": "H",
+          "mode": "empieza",
+          "question": "Habilidad que anula tipo Volador en tierra (Gravedad, Gravity)",
+          "answer": "Gravedad",
+          "aliases": ["Gravedad", "Gravity", "Gravedad"]
+        },
+        {
+          "letter": "I",
+          "mode": "empieza",
+          "question": "Item que sube Atq/AtqEsp 1 nivel al recibir golpe supereficaz (Baya Aguacate, Weakness Policy)",
+          "answer": "Política Debilidad",
+          "aliases": ["Política Debilidad", "Weakness Policy", "Politica Debilidad"]
+        },
+        {
+          "letter": "J",
+          "mode": "contiene",
+          "question": "Pokémon paradoja futuro de tipo Acero/Psíquico basado en Gallade (Ferroverdor)",
+          "answer": "Ferroverdor",
+          "aliases": ["Ferroverdor", "Iron Valiant", "Ferro Verlor", "Iron Valiant"]
+        },
+        {
+          "letter": "K",
+          "mode": "empieza",
+          "question": "Kilovatios de potencia base de Hiper Rayo (150 BP, 150 potencia)",
+          "answer": "150",
+          "aliases": ["150", "Ciento cincuenta"]
+        },
+        {
+          "letter": "L",
+          "mode": "empieza",
+          "question": "Límite de EVs totales en un Pokémon (510, 508 usable)",
+          "answer": "510",
+          "aliases": ["510", "Quinientos diez"]
+        },
+        {
+          "letter": "M",
+          "mode": "empieza",
+          "question": "Mecánica que permite movimientos de prioridad +1 en terreno Psíquico (Terreno Psíquico)",
+          "answer": "Terreno Psíquico",
+          "aliases": ["Terreno Psíquico", "Psychic Terrain", "Terreno Psiquico"]
+        },
+        {
+          "letter": "N",
+          "mode": "empieza",
+          "question": "Naturaleza que sube Atq y baja AtqEsp (Adamant, Tozudo)",
+          "answer": "Tozuda",
+          "aliases": ["Tozuda", "Adamant", "Tozudo"]
+        },
+        {
+          "letter": "Ñ",
+          "mode": "contiene",
+          "question": "Año de fundación de Game Freak (1989, originalmente como revista)",
+          "answer": "1989",
+          "aliases": ["1989", "Mil novecientos ochenta y nueve", "89"]
+        },
+        {
+          "letter": "O",
+          "mode": "empieza",
+          "question": "Objeto que permite a Ditto transformarse al entrar (Polvo Metálico, Metal Powder)",
+          "answer": "Polvo Metálico",
+          "aliases": ["Polvo Metálico", "Metal Powder", "Polvo Metalico"]
+        },
+        {
+          "letter": "P",
+          "mode": "empieza",
+          "question": "Probabilidad base de crítico en Gen 6+ (4.167%, 1/24)",
+          "answer": "4.167%",
+          "aliases": ["4.167%", "1/24", "4.17%", "Uno entre veinticuatro"]
+        },
+        {
+          "letter": "Q",
+          "mode": "contiene",
+          "question": "Quinta generación que introdujo triples y rotación (Blanco/Negro)",
+          "answer": "Quinta Generación",
+          "aliases": ["Quinta Generación", "Gen 5", "Generación 5", "Black White"]
+        },
+        {
+          "letter": "R",
+          "mode": "empieza",
+          "question": "Reducción de daño de Fuego bajo Lluvia (50%, 0.5x)",
+          "answer": "50%",
+          "aliases": ["50%", "Medio", "0.5x", "La mitad"]
+        },
+        {
+          "letter": "S",
+          "mode": "empieza",
+          "question": "Siglas de Video Game Championships (VGC)",
+          "answer": "VGC",
+          "aliases": ["VGC", "Video Game Championships"]
+        },
+        {
+          "letter": "T",
+          "mode": "empieza",
+          "question": "Tipo que no afecta a Fantasma (Normal, Lucha)",
+          "answer": "Normal",
+          "aliases": ["Normal", "Lucha", "Normal y Lucha"]
+        },
+        {
+          "letter": "U",
+          "mode": "contiene",
+          "question": "Último Pokémon de la Pokédex Nacional original (Mew, 151)",
+          "answer": "Mew",
+          "aliases": ["Mew", "Mew", "151"]
+        },
+        {
+          "letter": "V",
+          "mode": "empieza",
+          "question": "Velocidad base de Regieleki (200, la más alta del juego)",
+          "answer": "200",
+          "aliases": ["200", "Doscientos"]
+        },
+        {
+          "letter": "W",
+          "mode": "contiene",
+          "question": "World Championships 2022 campeón (Fernando Cifuentes, Junior; Ian Dutra, Senior; etc)",
+          "answer": "Ian Dutra",
+          "aliases": ["Ian Dutra", "Dutra", "Campeón 2022"]
+        },
+        {
+          "letter": "X",
+          "mode": "contiene",
+          "question": "Xerneas forma Activa vs Neutral (Fairy Aura, Aura Fairy)",
+          "answer": "Aura Fairy",
+          "aliases": ["Aura Fairy", "Fairy Aura", "Hada Aura", "Aura Hada"]
+        },
+        {
+          "letter": "Y",
+          "mode": "contiene",
+          "question": "Yveltal tiene habilidad Oscuridad Aura (Dark Aura, Aura Oscura)",
+          "answer": "Aura Oscura",
+          "aliases": ["Aura Oscura", "Dark Aura", "Oscuridad Aura"]
+        },
+        {
+          "letter": "Z",
+          "mode": "empieza",
+          "question": "Z-Cristal exclusivo de Pikachu (Pikashunium Z, Pikachu Z)",
+          "answer": "Pikachunium Z",
+          "aliases": ["Pikachunium Z", "Pikashunium Z", "Pikachu Z", "Pikaz"]
+        }
+      ]
+    }
+  ]
+}

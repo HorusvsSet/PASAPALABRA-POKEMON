@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Iconos PWA - Rosco Pokémon</title>
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; background: #0a0a16; color: #f8f8f8; }
+        h1 { color: #ffcb05; text-align: center; font-family: 'Press Start 2P', cursive; font-size: 1.5rem; }
+        .icon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 1rem; margin: 2rem 0; }
+        .icon-item { background: #1a1a36; border: 1px solid #2a2a4a; border-radius: 12px; padding: 1rem; text-align: center; }
+        .icon-item img { width: 80px; height: 80px; image-rendering: pixelated; border-radius: 8px; background: #0f0f1f; }
+        .icon-item label { display: block; margin-top: 0.5rem; font-size: 0.85rem; color: #b8b8d0; }
+        button { background: linear-gradient(135deg, #ffcb05, #e6b800); color: #0a0a16; border: none; padding: 1rem 2rem; border-radius: 8px; font-weight: 600; font-size: 1rem; cursor: pointer; width: 100%; margin-top: 1rem; }
+        button:hover { background: linear-gradient(135deg, #e6b800, #cc9900); }
+        .status { text-align: center; padding: 1rem; margin-top: 1rem; border-radius: 8px; display: none; }
+        .status.success { background: rgba(34,197,94,0.2); border: 1px solid #22c55e; color: #22c55e; display: block; }
+        .status.error { background: rgba(239,68,68,0.2); border: 1px solid #ef4444; color: #ef4444; display: block; }
+        .download-all { display: none; margin-top: 1rem; }
+        .download-all a { display: inline-block; margin: 0.25rem; padding: 0.5rem 1rem; background: #3b82f6; color: white; border-radius: 6px; text-decoration: none; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <h1>🎮 Generador de Iconos PWA</h1>
+    <p style="text-align:center; color:#b8b8d0;">Genera todos los iconos PNG necesarios para el PWA a partir del SVG</p>
+
+    <div class="icon-grid" id="iconGrid"></div>
+
+    <button id="generateBtn" onclick="generateAllIcons()">🔧 Generar todos los iconos</button>
+
+    <div id="status" class="status"></div>
+    <div id="downloadSection" class="download-all"></div>
+
+    <script>
+        const sizes = [72, 96, 128, 144, 152, 192, 384, 512];
+        const grid = document.getElementById('iconGrid');
+        const status = document.getElementById('status');
+        const downloadSection = document.getElementById('downloadSection');
+        const canvas = document.createElement('canvas');
+        const ctx = canvas.getContext('2d');
+        let generatedIcons = {};
+
+        // Crear placeholders visuales
+        sizes.forEach(size => {
+            const item = document.createElement('div');
+            item.className = 'icon-item';
+            item.id = `icon-${size}`;
+            item.innerHTML = `
+                <canvas width="${size}" height="${size}" id="canvas-${size}" style="width:80px;height:80px;"></canvas>
+                <label>${size}×${size}</label>
+            `;
+            grid.appendChild(item);
+        });
+
+        // Cargar SVG
+        const svgImage = new Image();
+        svgImage.onload = () => {
+            // Dibujar placeholders inmediatos
+            sizes.forEach(size => drawPlaceholder(size, svgImage));
+        };
+        svgImage.src = './icon.svg';
+
+        function drawPlaceholder(size, svgImg) {
+            const c = document.getElementById(`canvas-${size}`);
+            const ctx = c.getContext('2d');
+            c.width = size;
+            c.height = size;
+
+            // Fondo
+            const grad = ctx.createLinearGradient(0, 0, size, size);
+            grad.addColorStop(0, '#1a1a2e');
+            grad.addColorStop(0.5, '#16213e');
+            grad.addColorStop(1, '#0f0f1f');
+            ctx.fillStyle = grad;
+            ctx.fillRect(0, 0, size, size);
+
+            // Dibujar SVG escalado
+            ctx.drawImage(svgImg, 0, 0, size, size);
+        }
+
+        async function generateAllIcons() {
+            status.className = 'status';
+            status.textContent = 'Generando iconos...';
+            downloadSection.style.display = 'none';
+            downloadSection.innerHTML = '';
+            generatedIcons = {};
+
+            try {
+                for (const size of sizes) {
+                    canvas.width = size;
+                    canvas.height = size;
+
+                    // Fondo
+                    const grad = ctx.createLinearGradient(0, 0, size, size);
+                    grad.addColorStop(0, '#1a1a2e');
+                    grad.addColorStop(0.5, '#16213e');
+                    grad.addColorStop(1, '#0f0f1f');
+                    ctx.fillStyle = grad;
+                    ctx.fillRect(0, 0, size, size);
+
+                    // Dibujar SVG
+                    ctx.drawImage(svgImage, 0, 0, size, size);
+
+                    // Convertir a blob
+                    const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
+                    const url = URL.createObjectURL(blob);
+                    generatedIcons[size] = { blob, url };
+
+                    // Actualizar vista
+                    const img = document.querySelector(`#icon-${size} canvas`);
+                    if (img) {
+                        img.src = url;
+                        img.onload = () => URL.revokeObjectURL(url);
+                    }
+
+                    status.textContent = `Generado ${size}×${size}...`;
+                    await new Promise(r => setTimeout(r, 50)); // UI breathing
+                }
+
+                status.className = 'status success';
+                status.textContent = '✅ ¡Todos los iconos generados!';
+                downloadSection.style.display = 'block';
+
+                // Crear enlaces de descarga
+                sizes.forEach(size => {
+                    const a = document.createElement('a');
+                    a.href = generatedIcons[size].url;
+                    a.download = `icon-${size}.png`;
+                    a.textContent = `⬇ ${size}×${size}`;
+                    downloadSection.appendChild(a);
+                });
+
+                // Botón descargar ZIP (simulado)
+                const zipLink = document.createElement('a');
+                zipLink.href = '#';
+                zipLink.textContent = '📦 Descargar todos (ZIP) - usar script abajo';
+                zipLink.style.background = '#a855f7';
+                zipLink.onclick = (e) => {
+                    e.preventDefault();
+                    downloadAllAsZip();
+                };
+                downloadSection.appendChild(zipLink);
+
+            } catch (err) {
+                status.className = 'status error';
+                status.textContent = '❌ Error: ' + err.message;
+                console.error(err);
+            }
+        }
+
+        function downloadAllAsZip() {
+            // Crear ZIP usando JSZip si está disponible, sino instrucciones
+            const script = document.createElement('script');
+            script.src = 'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';
+            script.onload = () => createZip();
+            document.head.appendChild(script);
+        }
+
+        function createZip() {
+            const zip = new JSZip();
+            const folder = zip.folder('icons');
+
+            sizes.forEach(size => {
+                const dataUrl = generatedIcons[size].url;
+                // Convertir blob a base64
+                fetch(dataUrl).then(r => r.blob()).then(blob => {
+                    const reader = new FileReader();
+                    reader.onloadend = () => {
+                        folder.file(`icon-${size}.png`, reader.result.split(',')[1], { base64: true });
+                        if (size === 512) {
+                            zip.generateAsync({ type: 'blob' }).then(content => {
+                                const url = URL.createObjectURL(content);
+                                const a = document.createElement('a');
+                                a.href = url;
+                                a.download = 'pwa-icons.zip';
+                                a.click();
+                                URL.revokeObjectURL(url);
+                            });
+                        }
+                    };
+                    reader.readAsDataURL(blob);
+                });
+            });
+        }
+    </script>
+</body>
+</html>
