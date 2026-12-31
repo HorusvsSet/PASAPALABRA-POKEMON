@@ -1781,6 +1781,10 @@ function clearStats() {
 async function init() {
     cacheDOM();
 
+    // FORZAR ocultar modales y preview de stats al inicio (seguridad)
+    DOM.modalStats.modal.hidden = true;
+    DOM.select.statsPreview.hidden = true;
+
     // Cargar stats
     GameState.stats = loadStats();
     updateStatsPreview();
